@@ -5,7 +5,7 @@
 5. Core logic is available and testable through an API (hint: your event handlers often contain core logic)
 6. ARIA roles are used where appropriate
 7. All functionality can be navigated to and controlled via the keyboard
-    * See [[Quick-and-Dirty Website Accessibility Tests and Fixes]]
+    * See [[Quick and Dirty Website Accessibility Tests and Fixes]]
 8. Is responsive to different screen sizes
 9. Code is broken up into small, well named things, which are all independently testable in isolation from each other
 10. Errors are reported to the user clearly
