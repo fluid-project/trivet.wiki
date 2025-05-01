@@ -10,6 +10,6 @@
 9. Code is broken up into small, well named things, which are all independently testable in isolation from each other
 10. Errors are reported to the user clearly
 11. All JavaScript files pass [ESLint](http://eslint.org/)
-    * See Coding and Commit Standards for specific settings to use in jsHint.
+    * See [[Coding and Commit Standards]] for specific settings to use in jsHint.
 12. All HTML files pass the [W3C validator](http://validator.w3.org/)
 13. All JSON files pass [json lint](https://jsonlint.com/)
