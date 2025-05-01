@@ -1,3 +1,3 @@
-[[Laser Eye Checklist]]
-[[Quick-and-Dirty Website Accessibility Tests and Fixes]]
-[[Coding and Commit Standards]]
+* [[Coding and Commit Standards]]
+* [[Laser Eye Checklist]]
+* [[Quick-and-Dirty Website Accessibility Tests and Fixes]]
