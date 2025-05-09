@@ -8,7 +8,7 @@ All work should be associated with a particular JIRA issue. Fluid's github repos
 
 JIRA issues should be meaningful and describe the task, bug, or feature in a way that can be understood by the community. Opaque or general descriptions should be avoided. If you have a large task that will involve a number of substantial commits, consider breaking it up into subtasks.
 
-(see: [JIRA Best Practices](/wiki/spaces/fluid/pages/11586003/JIRA+Best+Practices))
+(see: [JIRA Best Practices](https://fluidproject.atlassian.net/wiki/spaces/fluid/pages/11586003/JIRA+Best+Practices))
 
 ### Commit Logs
 
@@ -20,14 +20,14 @@ All commits logs should include, at minimum, the following information:
 
 In rare cases, a commit may be trivial or entirely cosmetic (code reformatting, fixing typos in comments, etc). In those cases, it is acceptable to use the `NOJIRA` prefix for your log. Even in those cases, a meaningful summary and descriptive commit message should be included.
 
-![](https://fluidproject.atlassian.net/wiki/plugins/servlet/confluence/placeholder/macro?definition=e3RvYzptYXhMZXZlbD0zfG1pbkxldmVsPTJ9&locale=en_US&version=2)
-
 ### Example of a Good Commit Message
 
+```
 FLUID-99999: Add foo function to whirlygig
 
 Refactored the whirlygig to include a new foo algorithm based on the wireframes provided by the designers.
 (http://linkToWireFrames)
+```
 
 ## Pushing to the Project Repo During Bug Parade and Code Freeze Periods
 
@@ -46,7 +46,7 @@ Pushes to your own fork/clone of the project repo and to project repos that aren
     *   The review process consists of a code review and testing of the commit
     *   The result of the code review should be indicated on the jira
     *   All community members are encouraged to lend a hand with code reviews, but each commit must also be reviewed by a committer.
-        *   [Fluid Maintainers](/wiki/spaces/fluid/pages/11575952/Fluid+Maintainers)
+        *   [Fluid Maintainers](https://fluidproject.atlassian.net/wiki/spaces/fluid/pages/11575952/Fluid+Maintainers)
 
 ### During code freeze
 
@@ -67,7 +67,7 @@ When working with forks/clones of Fluid repositories, all branches should be nam
 
 Branches should be deleted when they have been merged back into the project repo or have been abandoned.
 
-(see: [GIT Tips and Tricks](/wiki/spaces/fluid/pages/11606238/GIT+Tips+and+Tricks))
+(see: [GIT Tips and Tricks](https://fluidproject.atlassian.net/wiki/spaces/fluid/pages/11606238/GIT+Tips+and+Tricks))
 
 ## Code Conventions
 
@@ -81,7 +81,7 @@ Code that is pushed into the project repo should not include debug statements (e
 
 ### Unit Tests
 
-Production-level code needs to be accompanied by a reasonable suite of unit tests. This helps others confirm that the code is working as intended, and allows the community to adopt more agile refactoring techniques while being more confident in our ability to avoid regressions. More information about unit testing is available on the [Writing JavaScript Unit Tests](/wiki/spaces/Infusion13/pages/9315976/Writing+JavaScript+Unit+Tests) page.
+Production-level code needs to be accompanied by a reasonable suite of unit tests. This helps others confirm that the code is working as intended, and allows the community to adopt more agile refactoring techniques while being more confident in our ability to avoid regressions. More information about unit testing is available on the [Writing JavaScript Unit Tests](https://fluidproject.atlassian.net/wiki/spaces/Infusion13/pages/9315976/Writing+JavaScript+Unit+Tests) page.
 
 ### JavaScript
 
@@ -93,7 +93,7 @@ JavaScript is a highly dynamic and loose language, and many common errors are no
 
 Coding style is always a contentious issue, often leading to unproductive "bike shed" debates. Style is a very personal decision. At the same time, style conventions help to make a code base more readable and approachable. In order to avoid arguments about coding style, we've chosen to follow someone else's coding style. In the case of JavaScript code, we're using [Douglas Crockford's code conventions](http://javascript.crockford.com/code.html). They're not perfect, and we don't follow them slavishly, but they provide us with a baseline for easily readable, consistent code that is less error prone. Use them.
 
-For hints on configuring Aptana/Eclipse for some of Douglas Crockford's code conventions see [Aptana (Eclipse) settings for coding conventions](/wiki/spaces/fluid/pages/11606535/Aptana+Eclipse+settings+for+coding+conventions)
+For hints on configuring Aptana/Eclipse for some of Douglas Crockford's code conventions see [Aptana (Eclipse) settings for coding conventions](https://fluidproject.atlassian.net/wiki/spaces/fluid/pages/11606535/Aptana+Eclipse+settings+for+coding+conventions)
 
 ## CSS Naming Conventions
 
